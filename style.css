@@ -18,12 +18,10 @@ body {
   padding: 30px;
   color: #eaffea;
 }
-
 header{
     display: flex;
     justify-content: space-between;
     align-items: center;
-
 }
 .title {
   display: flex;
@@ -55,9 +53,11 @@ button {
   font-weight: bold;
   cursor: pointer;
 }
+
 ul {
-  list-style: none;
+    list-style: none;
 }
+
 li {
   display: flex;
   align-items: center;
